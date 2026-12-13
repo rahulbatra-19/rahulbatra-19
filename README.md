@@ -21,7 +21,7 @@ I enjoy taking products from idea to production, working across frontend, backen
 
 Contributed to the development and scaling of a SaaS platform serving 400K+ users, working across web, mobile, and backend systems.
 
-- Delivered 100+ production features and integrations.
+- Delivered 200+ production features and integrations.
 - Built document automation, PDF rendering, and eSignature workflows.
 - Developed third-party integrations and customer-specific workflow solutions.
 - Worked across frontend, backend, and mobile applications.
