@@ -63,4 +63,4 @@ Most of my production work lives in private repositories, including commercial S
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/rahul-batra-739ba6203/) · [Portfolio](https://rahulbatra.vercel.app/) · [SheetSyncers](https://www.sheetsyncers.com/)
+[LinkedIn](https://www.linkedin.com/in/rahulbatra06/) · [Portfolio](https://rahulbatra.vercel.app/) · [SheetSyncers](https://www.sheetsyncers.com/)
