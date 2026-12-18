@@ -1,6 +1,6 @@
 # Hi, I'm Rahul Batra 👋
 
-**Full Stack Software Engineer | Web, Mobile & AI Engineering**
+**Full Stack & AI Automation Engineer | TypeScript, Node.js, React & AWS | SaaS, CRM Integrations & AI Workflows | Built SheetSyncers**
 
 I have 3+ years of experience building and shipping production SaaS products, mobile applications, third-party integrations, and AI-powered applications.
 
